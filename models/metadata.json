@@ -1,0 +1,177 @@
+{
+  "best_model": "Logistic Regression (Balanced)",
+  "feature_columns": [
+    "amount_usd",
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type",
+    "is_foreign_transaction",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "is_ai_generated_scam_attempt",
+    "merchant_risk_score",
+    "prior_disputes"
+  ],
+  "num_cols": [
+    "amount_usd",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "merchant_risk_score",
+    "prior_disputes",
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "is_ai_generated_scam_attempt"
+  ],
+  "cat_cols": [
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type"
+  ],
+  "bool_cols": [
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "is_ai_generated_scam_attempt"
+  ],
+  "train_means": {
+    "amount_usd": 134.42253625,
+    "hours_since_last_txn": 8.92698125,
+    "txn_count_last_24h": 3.1895625,
+    "distance_from_home_km": 22.120779374999998,
+    "card_age_months": 46.9714375,
+    "customer_age": 49.676125,
+    "account_balance_usd": 3319.28513625,
+    "cvv_retry_count": 0.1823125,
+    "velocity_score": 19.8531875,
+    "time_of_day_hour": 11.543625,
+    "day_of_week": 2.9956875,
+    "merchant_risk_score": 37.43764375,
+    "prior_disputes": 0.280375,
+    "is_foreign_transaction": 0.06125,
+    "is_new_merchant": 0.2304375,
+    "used_vpn": 0.08775,
+    "ip_country_mismatch": 0.058375,
+    "billing_shipping_mismatch": 0.044125,
+    "is_ai_generated_scam_attempt": 0.018625
+  },
+  "train_stds": {
+    "amount_usd": 264.5277586729778,
+    "hours_since_last_txn": 8.836637366506851,
+    "txn_count_last_24h": 1.7801198303083114,
+    "distance_from_home_km": 22.109822776376447,
+    "card_age_months": 6.765970575679308,
+    "customer_age": 18.414917168094163,
+    "account_balance_usd": 4398.848954032007,
+    "cvv_retry_count": 0.4243652998455247,
+    "velocity_score": 12.378846455943199,
+    "time_of_day_hour": 6.925214384516697,
+    "day_of_week": 2.0041943398852946,
+    "merchant_risk_score": 17.052497076722236,
+    "prior_disputes": 0.5305963203353817,
+    "is_foreign_transaction": 0.2397958118419941,
+    "is_new_merchant": 0.4211260414533568,
+    "used_vpn": 0.2829398185724455,
+    "ip_country_mismatch": 0.23445851456001895,
+    "billing_shipping_mismatch": 0.20537921185892086,
+    "is_ai_generated_scam_attempt": 0.13520078338618927
+  },
+  "model_comparison": [
+    {
+      "Model": "Logistic Regression (Balanced)",
+      "Precision": 0.1068,
+      "Recall": 0.8088,
+      "F1_Score": 0.1887,
+      "PR_AUC": 0.4383,
+      "Confusion_Matrix": [
+        [
+          3472,
+          460
+        ],
+        [
+          13,
+          55
+        ]
+      ]
+    },
+    {
+      "Model": "Random Forest (Standard)",
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1_Score": 0.0,
+      "PR_AUC": 0.2914,
+      "Confusion_Matrix": [
+        [
+          3932,
+          0
+        ],
+        [
+          68,
+          0
+        ]
+      ]
+    },
+    {
+      "Model": "Random Forest (Balanced)",
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1_Score": 0.0,
+      "PR_AUC": 0.1532,
+      "Confusion_Matrix": [
+        [
+          3932,
+          0
+        ],
+        [
+          68,
+          0
+        ]
+      ]
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Precision": 0.55,
+      "Recall": 0.1618,
+      "F1_Score": 0.25,
+      "PR_AUC": 0.3327,
+      "Confusion_Matrix": [
+        [
+          3923,
+          9
+        ],
+        [
+          57,
+          11
+        ]
+      ]
+    }
+  ]
+}
